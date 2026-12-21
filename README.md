@@ -55,7 +55,7 @@ That leaves an LLM writing ad-hoc parsing code on every run against specs that e
 | Permissive Unverified Baseline | 17 / 48 | 35.4% | 3 / 24 | 14 / 24 |
 | **TieCheck Deterministic Engine** | **48 / 48** | **100.0%** | **24 / 24** | **24 / 24** |
 
-- **10× Shuffle & Cache-Strip Invariance:** Across 10 seeded shuffles of cell insertion order, budget row order, and attribution record order, TieCheck produces **10/10 byte-identical sanity findings** (`fnv1a:2e23ea46`) and **10/10 byte-identical exact-tying bridges** (`fnv1a:a7323bd1`, tie error `$0.00`).
+- **10× Shuffle & Cache-Strip Invariance:** Across 10 seeded shuffles of cell insertion order, budget row order, and attribution record order, TieCheck produces **10/10 byte-identical sanity findings** (`fnv1a:837d8236`) and **10/10 byte-identical exact-tying bridges** (`fnv1a:a7323bd1`, tie error `$0.00`).
 
 ![TieCheck 48-Case Eval Harness and 10x Invariance Proof](docs/uat/03-eval-harness-desktop.png)
 

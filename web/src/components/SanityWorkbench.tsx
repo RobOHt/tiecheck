@@ -605,7 +605,8 @@ export function SanityWorkbench() {
             </span>
           </div>
           <div className="kpi-meta" style={{ marginTop: "3px" }}>
-            {activePresetMeta ? getPresetHint(activePresetMeta) : `${report.modelName} (${report.periodCovered})`}
+            {report.reviewedClean.length} of 5 checklist categories clean ·{" "}
+            <span className="mono">{report.stats.totalCells}</span> cells audited
           </div>
         </div>
       </div>
